@@ -1,5 +1,4 @@
-# Freecell-Solitaire
-Freecell Solitaire Unblocked
+# Freecell-Solitaire Unblocked
 
 FreeCell Solitaire is a classic, strategy-based card game you can play directly in your browser. All 52 cards are dealt face-up across eight tableau columns, giving you full visibility of the deal from the start. Your goal is to move every card to the four foundation piles, building each suit from Ace to King.
 
